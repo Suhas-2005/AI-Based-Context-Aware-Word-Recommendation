@@ -21,3 +21,4 @@ An intelligent word autocomplete system built using **Trie Data Structure** and 
 ```bash
 Python 3.8 or higher
 pip package manager
+pip3 install streamlit
